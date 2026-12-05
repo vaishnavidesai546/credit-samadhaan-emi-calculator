@@ -1,7 +1,6 @@
 # FinCalc — Loan EMI Calculator
 
-A responsive React loan EMI calculator built with Vite, JavaScript and CSS.
-
+A responsive and user-friendly loan EMI calculator built using React, Vite, JavaScript, and CSS. It helps users estimate their monthly EMI, total interest payable, and total loan repayment based on the loan amount, annual interest rate, and tenure.
 ## Features
 - Home, car and personal loan quick-start presets
 - Editable loan amount, annual interest rate and tenure
